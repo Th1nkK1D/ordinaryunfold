@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  svelte-preprocess: false
+  workerd: true
+minimumReleaseAgeExclude:
+  - autoprefixer@10.7.1
