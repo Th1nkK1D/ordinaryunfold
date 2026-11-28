@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { spring, type SpringOpts } from 'svelte/motion';
+	import { spring, type SpringOptions } from 'svelte/motion';
 	interface Props {
 		class?: string;
 	}
@@ -9,7 +9,7 @@
 
 	const UPDATE_MS = 3000;
 
-	const sptringConfig: SpringOpts = {
+	const sptringConfig: SpringOptions = {
 		stiffness: 0.01,
 		damping: 1
 	};
